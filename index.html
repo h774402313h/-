@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعة جدة - تسجيل الدخول</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Logo Section -->
+        <div class="logo-section">
+            <img src="تنزيل.png" alt="جامعة جدة" class="logo">
+        </div>
+
+        <!-- Login Form -->
+        <div class="login-form">
+            <h3>تسجيل الدخول</h3>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="اسم المستخدم" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="كلمة المرور" required>
+                </div>
+                <div class="reset-link">
+                    <a href="#">Reset كلمة المرور</a>
+                </div>
+                <div id="error-message" style="color: red; text-align: center; margin-top: 10px; display: none;"></div>
+                <button type="submit" class="login-btn">متابعة</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
